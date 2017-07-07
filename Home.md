@@ -1,11 +1,8 @@
 # nysol-view rubygems
 
 ### SIMPLE INSTALL
-rake install
 
-or 
-
-sudo rake install
+gem install nysol-view
 
 
 ###  refer
